@@ -62,7 +62,7 @@ declare -A debian=(
 
 declare -A alpine=(
     [mainline]='3.25'
-    [stable]='3.24'
+    [stable]='3.25'
 )
 
 # When we bump njs version in a stable release we don't move the tag in the
