@@ -61,7 +61,7 @@ declare -A debian=(
 )
 
 declare -A alpine=(
-    [mainline]='3.24'
+    [mainline]='3.25'
     [stable]='3.24'
 )
 
