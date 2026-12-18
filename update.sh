@@ -18,8 +18,8 @@ declare -A nginx=(
 
 # Current njs versions
 declare -A njs=(
-    [mainline]='1.0.2'
-    [stable]='1.0.2'
+    [mainline]='1.0.3'
+    [stable]='1.0.3'
 )
 
 # Current njs patchlevel version
