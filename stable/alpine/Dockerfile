@@ -5,7 +5,7 @@
 #
 FROM nginx:1.30.9-alpine-slim
 
-ENV NJS_VERSION   1.0.2
+ENV NJS_VERSION   1.0.3
 ENV NJS_RELEASE   1
 ENV ACME_VERSION  0.4.2
 
